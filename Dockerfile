@@ -1,24 +1,23 @@
-FROM node:16 as web
+# syntax=docker/dockerfile:1
+
+FROM node:20-alpine AS web
 WORKDIR /web
-COPY . .
-WORKDIR /web/server/app/
-RUN npm install
+COPY server/app/package.json server/app/package-lock.json ./
+RUN npm ci --no-audit --no-fund
+COPY server/app/ ./
 RUN npm run build
 
-FROM golang as build
-WORKDIR /go/src/
+FROM golang:1.23-alpine AS build
+WORKDIR /go/src
 COPY . .
-COPY --from=web /web/ .
-
+COPY --from=web /web/dist ./server/app/dist
 ENV CGO_ENABLED=0
-RUN go get -d -v ./...
-RUN go install -v ./...
-WORKDIR /go/src/cmd/openbooks/
-RUN go build
+RUN go mod download
+RUN go build -o /openbooks ./cmd/openbooks
 
-FROM gcr.io/distroless/static as app
+FROM gcr.io/distroless/static-debian12 AS app
 WORKDIR /app
-COPY --from=build /go/src/cmd/openbooks/openbooks .
+COPY --from=build /openbooks .
 
 EXPOSE 80
 VOLUME [ "/books" ]

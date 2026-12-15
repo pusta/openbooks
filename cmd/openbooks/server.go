@@ -5,8 +5,8 @@ import (
 	"path"
 	"path/filepath"
 
-	"github.com/evan-buss/openbooks/server"
-	"github.com/evan-buss/openbooks/util"
+	"github.com/pusta/openbooks/server"
+	"github.com/pusta/openbooks/util"
 
 	"github.com/spf13/cobra"
 )

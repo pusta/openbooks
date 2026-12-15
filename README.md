@@ -2,7 +2,7 @@
 
 > NOTE: Going forward only the latest release will be supported. If you encounter any issues, be sure you are using the latest version.
 
-[![Docker Pulls](https://img.shields.io/docker/pulls/evanbuss/openbooks.svg)](https://hub.docker.com/r/evanbuss/openbooks/)
+[![GHCR Pulls](https://img.shields.io/badge/ghcr.io-pusta%2Fopenbooks-blue)](https://github.com/pusta/openbooks/pkgs/container/openbooks)
 
 Openbooks allows you to download ebooks from irc.irchighway.net quickly and easily.
 
@@ -16,7 +16,7 @@ Openbooks allows you to download ebooks from irc.irchighway.net quickly and easi
 
 ### Binary
 
-1. Download the latest release for your platform from the [releases page](https://github.com/evan-buss/openbooks/releases).
+1. Download the latest release for your platform from the [releases page](https://github.com/pusta/openbooks/releases).
 2. Run the binary
    - Linux users may have to run `chmod +x [binary name]` to make it executable
 3. `./openbooks --help`
@@ -25,16 +25,16 @@ Openbooks allows you to download ebooks from irc.irchighway.net quickly and easi
 ### Docker
 
 - Basic config
-  - `docker run -p 8080:80 evanbuss/openbooks`
+  - `docker run -p 8080:80 ghcr.io/pusta/openbooks`
 - Config to persist all eBook files to disk
-  - `docker run -p 8080:80 -v /home/evan/Downloads/openbooks:/books evanbuss/openbooks --persist`
+  - `docker run -p 8080:80 -v ~/Downloads/openbooks:/books ghcr.io/pusta/openbooks --persist`
 
 ### Setting the Base Path
 
 OpenBooks server doesn't have to be hosted at the root of your webserver. The basepath value allows you to host it behind a reverse proxy. The base path value must have opening and closing forward slashes (default "/").
 
 - Docker
-  - `docker run -p 8080:80 -e BASE_PATH=/openbooks/ evanbuss/openbooks`
+  - `docker run -p 8080:80 -e BASE_PATH=/openbooks/ ghcr.io/pusta/openbooks`
 - Binary
   - `./openbooks server --basepath /openbooks/`
 

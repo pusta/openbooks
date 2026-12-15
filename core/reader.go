@@ -6,7 +6,7 @@ import (
 	"log"
 	"strings"
 
-	"github.com/evan-buss/openbooks/irc"
+	"github.com/pusta/openbooks/irc"
 )
 
 type event int

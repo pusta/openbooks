@@ -12,11 +12,11 @@ If you'd prefer to use OpenBooks from your terminal, check out [CLI Mode](./conf
 
 ### Docker
 
-`docker run -p 8080:80 evanbuss/openbooks`
+`docker run -p 8080:80 ghcr.io/pusta/openbooks`
 
 : Basic configuration that exposes the web interface on [http://localhost:8080](http://localhost:8080) and saves all files to an anonymous volume.
 
-`docker run -p 8080:80 -v ~/Downloads/openbooks:/books evanbuss/openbooks --persist`
+`docker run -p 8080:80 -v ~/Downloads/openbooks:/books ghcr.io/pusta/openbooks --persist`
 
 : More advanced configuration that exposes the web interface on [http://localhost:8080](http://localhost:8080) and persists all eBook files to the mounted volume at `~/Downloads/openbooks`.
 
@@ -24,7 +24,7 @@ If you'd prefer to use OpenBooks from your terminal, check out [CLI Mode](./conf
 
 ### Executable
 
-1. Download the latest release for your platform from the [releases page](https://github.com/evan-buss/openbooks/releases).
+1. Download the latest release for your platform from the [releases page](https://github.com/pusta/openbooks/releases).
 2. Execute it from your terminal in Server (`./openbooks server`) or CLI (`./openbooks cli`) mode.
 
    - Linux users may have to run `chmod +x [binary name]` to make it executable

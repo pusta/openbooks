@@ -1,5 +1,5 @@
-[![Docker Pulls](https://img.shields.io/docker/pulls/evanbuss/openbooks.svg)](https://hub.docker.com/r/
-evanbuss/openbooks/)
+[![Docker Pulls](https://img.shields.io/docker/pulls/ghcr.io/pusta/openbooks.svg)](https://hub.docker.com/r/
+ghcr.io/pusta/openbooks/)
 
 The OpenBooks docker image allows you to run [Server Mode](../modes/server.md). A multi-platform Docker container is published to Docker Hub for each release.
 
@@ -12,7 +12,7 @@ version: "3.3"
 services:
   openbooks:
     container_name: OpenBooks
-    image: evanbuss/openbooks:latest
+    image: ghcr.io/pusta/openbooks:latest
     restart: unless-stopped
     ports:
       - "8080:80"
@@ -31,15 +31,15 @@ Use the `environment` property to optionally set a custom base path for the serv
 
 ## Image Tags
 
-`evanbuss/openbooks:latest`
+`ghcr.io/pusta/openbooks:latest`
 
 : The majority of users will want this image and will always be up to date with the latest release. Note that auto-updating between version could break configuration.[^1]
 
-`evanbuss/openbooks:X.X.X`
+`ghcr.io/pusta/openbooks:X.X.X`
 
 : Version specific tags. Each time a new release is cut, a new version tagged image is published.
 
-`evanbuss/openbooks:edge`
+`ghcr.io/pusta/openbooks:edge`
 
 : Built from the latest development build. This image is best if you want to test the latest changes but be warned that it could be unstable and not work at all.
 

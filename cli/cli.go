@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/evan-buss/openbooks/core"
-	"github.com/evan-buss/openbooks/irc"
+	"github.com/pusta/openbooks/core"
+	"github.com/pusta/openbooks/irc"
 )
 
 type Config struct {

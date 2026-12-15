@@ -6,7 +6,7 @@ import (
 	"math"
 	"path"
 
-	"github.com/evan-buss/openbooks/core"
+	"github.com/pusta/openbooks/core"
 )
 
 //go:generate stringer -type=MessageType

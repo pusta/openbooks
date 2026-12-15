@@ -13,9 +13,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/evan-buss/openbooks/core"
-	"github.com/evan-buss/openbooks/irc"
-	"github.com/evan-buss/openbooks/util"
+	"github.com/pusta/openbooks/core"
+	"github.com/pusta/openbooks/irc"
+	"github.com/pusta/openbooks/util"
 )
 
 var servers []string

@@ -5,7 +5,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/evan-buss/openbooks/irc"
+	"github.com/pusta/openbooks/irc"
 )
 
 // Specific irc.irchighway.net commands

@@ -6,7 +6,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/evan-buss/openbooks/irc"
+	"github.com/pusta/openbooks/irc"
 	"io/fs"
 	"log"
 	"net/http"

@@ -1,4 +1,4 @@
-module github.com/evan-buss/openbooks
+module github.com/pusta/openbooks
 
 go 1.19
 

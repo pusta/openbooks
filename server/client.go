@@ -5,7 +5,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/evan-buss/openbooks/irc"
+	"github.com/pusta/openbooks/irc"
 	"github.com/google/uuid"
 
 	"github.com/gorilla/websocket"
